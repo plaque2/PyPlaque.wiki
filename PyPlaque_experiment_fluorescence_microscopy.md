@@ -1,4 +1,4 @@
-# [PyPlaque.experiment](PyPlaque_experiment.md).fluorescence_microscopy
+# [PyPlaque.experiment](PyPlaque_experiment).fluorescence_microscopy
 
 
 ## FluorescenceMicroscopy(object)
