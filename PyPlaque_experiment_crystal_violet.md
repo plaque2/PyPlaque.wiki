@@ -1,4 +1,4 @@
-# [PyPlaque.experiment](PyPlaque_experiment.md).crystal_violet
+# [PyPlaque.experiment](PyPlaque_experiment).crystal_violet
 
 
 ## CrystalViolet(object)
