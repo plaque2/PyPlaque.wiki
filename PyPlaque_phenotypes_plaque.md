@@ -1,4 +1,4 @@
-# [PyPlaque.phenotypes](PyPlaque_phenotypes.md).plaque
+# [PyPlaque.phenotypes](PyPlaque_phenotypes).plaque
 
 
 ## Plaque(object)

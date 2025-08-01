@@ -1,4 +1,4 @@
-# [PyPlaque.view](PyPlaque_view.md).fp_readout_object
+# [PyPlaque.view](PyPlaque_view).fp_readout_object
 
 
 ## PlaqueObjectReadout(object)

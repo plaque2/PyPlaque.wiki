@@ -1,4 +1,4 @@
-# [PyPlaque.specimen](PyPlaque_specimen.md).plaques_mask
+# [PyPlaque.specimen](PyPlaque_specimen).plaques_mask
 
 
 ## PlaquesMask(object)

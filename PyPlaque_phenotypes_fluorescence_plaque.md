@@ -1,4 +1,4 @@
-# [PyPlaque.phenotypes](PyPlaque_phenotypes.md).fluorescence_plaque
+# [PyPlaque.phenotypes](PyPlaque_phenotypes).fluorescence_plaque
 
 
 ## FluorescencePlaque(Plaque)

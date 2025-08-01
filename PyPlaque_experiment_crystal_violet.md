@@ -10,8 +10,9 @@
   Attributes:
     plate_folder (str, required): The main directory containing subdirectories of the plates.
 
-    plate_mask_folder (str, required): The main directory containing subdirectories of the 
-                                      plate masks.
+    plate_mask_folder (str, optional): The main directory containing subdirectories of the 
+                                      plate masks. Gets created automatically in the same structure
+                                      as plate_folder if not given.
 
     params (dict, optional): A dictionary of parameters for crystal violet plaques, thresholding, 
                             etc. Default is an empty dictionary with default values set.
@@ -62,7 +63,7 @@ lists all directories if no pattern is provided.
 
 Args:
   whole_plate (bool, optional): A flag to determine whether to consider that folders 
-                                have whole plate images or not (wells images of a plate 
+                                have whole plate images or not (well images of a plate 
                                 instead). Default is False.
   folder_pattern (str, optional): A regular expression pattern used to filter directory names.
 

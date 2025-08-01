@@ -1,4 +1,4 @@
-# [PyPlaque.view](PyPlaque_view.md).generate_plate_readout
+# [PyPlaque.view](PyPlaque_view).generate_plate_readout
 
 
 ## PlateReadout(object)

@@ -1,4 +1,4 @@
-# [PyPlaque.view](PyPlaque_view.md).plate_image
+# [PyPlaque.view](PyPlaque_view).plate_image
 
 
 ## PlateImage(object)

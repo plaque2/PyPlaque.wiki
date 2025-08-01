@@ -1,4 +1,4 @@
-# [PyPlaque.phenotypes](PyPlaque_phenotypes.md).crystal_violet_plaque
+# [PyPlaque.phenotypes](PyPlaque_phenotypes).crystal_violet_plaque
 
 
 ## CrystalVioletPlaque(Plaque)

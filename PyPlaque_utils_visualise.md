@@ -1,4 +1,4 @@
-# [PyPlaque.utils](PyPlaque_utils.md).visualise
+# [PyPlaque.utils](PyPlaque_utils).visualise
 
 
 ## Functions:

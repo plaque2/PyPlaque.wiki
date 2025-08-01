@@ -1,4 +1,4 @@
-# [PyPlaque.specimen](PyPlaque_specimen.md).plaques_well
+# [PyPlaque.specimen](PyPlaque_specimen).plaques_well
 
 
 ## PlaquesWell(object)

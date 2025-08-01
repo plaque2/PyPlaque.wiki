@@ -10,8 +10,9 @@
   Attributes:
     plate_folder (str, required): The main directory containing subdirectories of the plates.
 
-    plate_mask_folder (str, required): The main directory containing subdirectories of the 
-                                    plate masks.
+    plate_mask_folder (str, optional): The main directory containing subdirectories of the 
+                                    plate masks. Gets created automatically in the same structure
+                                      as plate_folder if not given.
 
     params (dict, optional): A dictionary of parameters for nuclei and virus channels to be used 
                             for generating masks and readouts. Default is an empty dictionary.

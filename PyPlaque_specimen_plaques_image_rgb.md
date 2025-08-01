@@ -1,4 +1,4 @@
-# [PyPlaque.specimen](PyPlaque_specimen.md).plaques_image_rgb
+# [PyPlaque.specimen](PyPlaque_specimen).plaques_image_rgb
 
 
 ## PlaquesImageRGB(PlaquesMask)

@@ -1,4 +1,4 @@
-# [PyPlaque.utils](PyPlaque_utils.md).picks
+# [PyPlaque.utils](PyPlaque_utils).picks
 
 
 ## Functions:

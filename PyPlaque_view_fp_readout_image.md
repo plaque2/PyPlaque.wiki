@@ -1,4 +1,4 @@
-# [PyPlaque.view](PyPlaque_view.md).fp_readout_image
+# [PyPlaque.view](PyPlaque_view).fp_readout_image
 
 
 ## WellImageReadout(object)

@@ -1,4 +1,4 @@
-# [PyPlaque.utils](PyPlaque_utils.md).segment_plaque
+# [PyPlaque.utils](PyPlaque_utils).segment_plaque
 
 
 ## Functions:
